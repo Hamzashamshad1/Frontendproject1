@@ -1,11 +1,52 @@
 <!DOCTYPE html>
 <html lang="en">
-<head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Document</title>
-</head>
-<body>
-    <p>mnkgi</p>
-</body>
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Quiz game</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <div class="container">
+      <div class="quizstart re screen" id="quizstarter">
+        <h1>Quiz Time!</h1>
+        <p>Test your knowledge with these fun questions</p>
+        <button id="startbutton">Start Quiz</button>
+      </div>
+
+      <div class="quizscreen screen" id="quiz1screen">
+        <div class="quizheader">
+          <h2 id="questiontxt">question</h2>
+          <div class="quizinfo">
+            <p>
+              Question <span id="questionstart">1</span>of
+              <span id="questionend">5</span>
+            </p>1
+            <p id="score">score: <span id="scorechanges"></span></p>
+          </div>
+        </div>
+        <div class="answercontainer" id="answercontainer">
+          <!-- later on -->
+        </div>
+        <div class="progressbar">
+          <div class="progree" id="progress"></div>
+        </div>
+      </div>
+
+      <div class="resultscreen screen" id="screen">
+        <h1>Quiz Results</h1>
+        <div class="scoreannounce" id="scoreannounce">
+          <p>You Scored <span id="0">0</span>out of <span id="5"></span></p>
+        </div>
+        <h2>Keep studying! you will get better!</h2>
+        <div class="restartbutton" id="restartbutton">
+<button id="restartbutton" >restart quiz</button>
+        </div>
+      </div>
+    </div>
+<script src="script1.js"></script>
+
+<script src=""></script>
+  </body>
 </html>
+ 

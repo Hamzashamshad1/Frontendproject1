@@ -1,0 +1,127 @@
+/* Reset */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+}
+
+/* Body background with gradient */
+body {
+  background: linear-gradient(135deg, #6a11cb, #2575fc);
+  color: #fff;
+  min-height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+/* Container */
+.container {
+  background: rgba(255, 255, 255, 0.1);
+  backdrop-filter: blur(12px);
+  border-radius: 15px;
+  padding: 30px;
+  width: 500px;
+  box-shadow: 0 8px 25px rgba(0, 0, 0, 0.3);
+}
+
+/* Screens */
+.screen {
+  display: none;
+  text-align: center;
+}
+
+#quizstarter {
+  display: block;
+}
+
+/* Buttons */
+button {
+  background: #ff9800;
+  border: none;
+  color: #fff;
+  padding: 12px 25px;
+  border-radius: 8px;
+  font-size: 16px;
+  margin: 10px 0;
+  cursor: pointer;
+  transition: 0.3s ease;
+}
+
+button:hover {
+  background: #e68900;
+  transform: scale(1.05);
+}
+
+/* Question */
+.quizheader h2 {
+  margin-bottom: 15px;
+  color: #fff;
+  font-size: 22px;
+}
+
+/* Answer buttons */
+.answercontainer {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.answer-btn {
+  background: #2196f3;
+  color: #fff;
+  border: none;
+  padding: 12px;
+  border-radius: 8px;
+  transition: 0.3s ease;
+}
+
+.answer-btn:hover {
+  background: #1976d2;
+}
+
+.answer-btn.correct {
+  background: #4caf50 !important;
+}
+
+.answer-btn.incorrect {
+  background: #f44336 !important;
+}
+
+/* Score + progress */
+.quizinfo {
+  display: flex;
+  justify-content: space-between;
+  margin-bottom: 15px;
+}
+
+.progressbar {
+  width: 100%;
+  height: 10px;
+  background: rgba(255, 255, 255, 0.3);
+  border-radius: 10px;
+  margin-top: 20px;
+  overflow: hidden;
+}
+
+#progress {
+  height: 100%;
+  width: 0;
+  background: #ffeb3b;
+  border-radius: 10px;
+  transition: width 0.5s ease;
+}
+
+/* Results */
+.resultscreen h1 {
+  color: #ffeb3b;
+}
+
+.restartbutton button {
+  background: #00c853;
+}
+
+.restartbutton button:hover {
+  background: #009624;
+}
